@@ -1,26 +1,26 @@
-[![arckhe-tds — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-tds/docs/index.html)
-
 # arckhe-tds — ARCKHÉ AI
 
-Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
+[![arckhe-tds](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-tds/)
 
-**URL:** https://linnoff88-dev.github.io/arckhe-tds/docs/index.html
+**Conteúdo completo:** [https://linnoff88-dev.github.io/arckhe-tds/](https://linnoff88-dev.github.io/arckhe-tds/)
 
-## Estrutura
+## O que há neste repositório
 
-| Pasta | Conteúdo |
-|---|---|
-| `.bmad-core/` | Conteúdo publicado |
-| `.claude/` | Conteúdo publicado |
-| `doc/` | Conteúdo publicado |
-| `docs/` | Conteúdo publicado |
-| `ref/` | Conteúdo publicado |
+- `doc`
+- `docs`
+- `index.html`
+- `package-lock.json`
+- `package.json`
+- `ref`
 
-## Navegação
+## Na mesma família (N13)
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-tds/docs/index.html)
-- [Repositório](https://github.com/linnoff88-dev/arckhe-tds)
+Outros projetos do núcleo **N13** — Educação ARCKHÉ (cursos temáticos avulsos):
+
+- [curso-monetizacao](https://linnoff88-dev.github.io/arckhe-curso-monetizacao/guia/)
+- [do-prompt-ao-papel](https://linnoff88-dev.github.io/arckhe-do-prompt-ao-papel/guia/)
+- [curso-cinema-ia](https://linnoff88-dev.github.io/arckhe-curso-cinema-ia/guia/)
 
 ---
 
-ARCKHÉ AI · [linnoff88-dev/arckhe-tds](https://github.com/linnoff88-dev/arckhe-tds)
+ARCKHÉ AI · [arckhe-tds](https://github.com/linnoff88-dev/arckhe-tds)
